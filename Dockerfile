@@ -1,5 +1,5 @@
 FROM debian:12@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6 AS builder
-ARG PDNS_VERSION=4.9.20
+ARG PDNS_VERSION=4.9.21
 
 WORKDIR /build
 # Make pdns build dependencies
